@@ -1,0 +1,46 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+env/
+venv/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Model outputs
+# =========================
+outputs/model/*.joblib
+outputs/model/*.json
+
+# =========================
+# Data (IMPORTANT)
+# =========================
+
+# Ignore all CSVs in data/
+data/*.csv
+
+# BUT allow specific files (ejemplo público)
+!data/absentismo_contratos.csv
+
+# =========================
+# Logs / temp
+# =========================
+*.log

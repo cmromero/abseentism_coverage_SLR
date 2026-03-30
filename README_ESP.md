@@ -1,4 +1,4 @@
-# Absentismo IT → Contratos temporales de cobertura  
+﻿# Absentismo IT → Contratos temporales de cobertura  
 ## Proyecto de regresión lineal simple para estimar el efecto del absentismo laboral sobre la contratación temporal
 
 Este repositorio muestra un proyecto completo de análisis de datos orientado a responder una pregunta muy concreta dentro del ámbito de recursos humanos:
@@ -222,6 +222,7 @@ Aunque este repositorio muestra una primera versión funcional, cualquier uso re
 absentismo-it-contratos-regresion/
 │
 ├── README.md
+├── README_ESP.md (readme in spanish)
 ├── requirements.txt
 ├── .gitignore
 │

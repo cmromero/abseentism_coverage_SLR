@@ -1,4 +1,4 @@
-# Absenteeism IT → Temporary Coverage Contracts  
+﻿# Absenteeism IT → Temporary Coverage Contracts  
 ## A simple linear regression project to estimate the effect of absenteeism on temporary hiring
 
 This repository presents a complete data analysis project aimed at answering a very specific question within the field of human resources:
@@ -222,6 +222,7 @@ Although this repository provides a first functional version, any real-world use
 absentismo-it-contratos-regresion/
 │
 ├── README.md
+├── README_ESP.md (readme in spanish)
 ├── requirements.txt
 ├── .gitignore
 │
